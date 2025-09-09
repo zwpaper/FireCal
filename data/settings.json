@@ -1,0 +1,28 @@
+{
+  "initialFunds": 1000000,
+  "monthlyExpenses": [
+    {
+      "id": "1",
+      "category": "食物",
+      "amount": 3000
+    },
+    {
+      "id": "2",
+      "category": "住房",
+      "amount": 5000
+    },
+    {
+      "id": "3",
+      "category": "交通",
+      "amount": 1000
+    },
+    {
+      "id": "4",
+      "category": "娱乐",
+      "amount": 2000
+    }
+  ],
+  "expectedReturnRate": 7,
+  "inflationRate": 3,
+  "calculationYears": 10
+}
